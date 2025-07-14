@@ -1,11 +1,11 @@
 {
     "scan_paths": [
-        "/Users/lawr/Data Organization/UnifiedDataFramework/personal",
-        "/Users/lawr/Data Organization/UnifiedDataFramework/professional",
-        "/Users/lawr/Data Organization/UnifiedDataFramework/academic",
-        "/Users/lawr/Data Organization/UnifiedDataFramework/legal",
-        "/Users/lawr/Data Organization/UnifiedDataFramework/clinical",
-        "/Users/lawr/Data Organization/UnifiedDataFramework/technical"
+        "/Users/lawr/DataOrg/personal",
+        "/Users/lawr/DataOrg/professional",
+        "/Users/lawr/DataOrg/academic",
+        "/Users/lawr/DataOrg/legal",
+        "/Users/lawr/DataOrg/clinical",
+        "/Users/lawr/DataOrg/technical"
     ],
     "action": "report",
     "hash_algorithm": "sha256",

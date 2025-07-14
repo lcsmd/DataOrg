@@ -5,14 +5,40 @@ terminated by \r\nQB> prompt.
 This module hides connection setup/teardown and provides send_cmd()."""
 
 from __future__ import annotations
-import telnetlib
+try:
+    import telnetlib  # stdlib on CPython <=3.11
+except ModuleNotFoundError:
+    import telnetlib3 as telnetlib  # fallback for Py>=3.12
 import json
+import os
 import logging
 from pathlib import Path
 from typing import Optional
 
 CONFIG_PATH = Path(__file__).with_suffix("").parent / "qm_config.json"
 logger = logging.getLogger("qm_connection")
+
+# Attempt to load environment variables from an optional env.txt/.env file in the same
+# directory. This lets users store sensitive credentials outside of version control.
+try:
+    from dotenv import load_dotenv  # type: ignore
+
+    # Look for either .env or env.txt next to this module
+    for _fname in (".env", "env.txt"):
+        _env_path = Path(__file__).with_suffix("").parent / _fname
+        if _env_path.exists():
+            load_dotenv(_env_path)  # do not override explicit env_vars
+            break
+except ImportError:
+    # python-dotenv not installed – simple fallback: load KEY=VALUE lines ourselves
+    for _fname in (".env", "env.txt"):
+        _env_path = Path(__file__).with_suffix("").parent / _fname
+        if _env_path.exists():
+            for _line in _env_path.read_text().splitlines():
+                if _line.strip() and not _line.strip().startswith("#") and "=" in _line:
+                    k, v = _line.split("=", 1)
+                    os.environ.setdefault(k.strip(), v.strip())
+            break
 
 class QMConnection:
     """Context-manager wrapper around a QM telnet session."""
@@ -29,14 +55,24 @@ class QMConnection:
 
     @classmethod
     def from_config(cls, cfg_path: Path = CONFIG_PATH):
+        # Load baseline settings from JSON file
         data = json.loads(cfg_path.read_text())
+
+        # Environment variables override JSON – this lets users keep secrets
+        host = os.getenv("QM_HOST", data["host"])
+        port = int(os.getenv("QM_PORT", data["port"]))
+        account = os.getenv("QM_ACCOUNT", data["account"])
+        username = os.getenv("QM_USERNAME", data["username"])
+        password = os.getenv("QM_PASSWORD", data["password"])
+        timeout = int(os.getenv("QM_CONNECT_TIMEOUT", data.get("connect_timeout", 10)))
+
         return cls(
-            host=data["host"],
-            port=data["port"],
-            account=data["account"],
-            username=data["username"],
-            password=data["password"],
-            timeout=data.get("connect_timeout", 10),
+            host=host,
+            port=port,
+            account=account,
+            username=username,
+            password=password,
+            timeout=timeout,
         )
 
     # ---------- connection helpers ----------

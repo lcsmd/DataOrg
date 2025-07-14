@@ -1,0 +1,202 @@
+{
+  "DOCUMENT": {
+    "fields": {
+      "title": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "path": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "checksum": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "created": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "tags": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "mime": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "MEDIA": {
+    "fields": {
+      "filename": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "path": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "type": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "created": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "tags": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "width": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "height": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "TRANSCRIPT": {
+    "fields": {
+      "source_id": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "text": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "lang": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "created": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "TAG": {
+    "fields": {
+      "name": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "parent": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "use_count": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "USER": {
+    "fields": {
+      "name": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "email": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "role": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "created": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "JOB": {
+    "fields": {
+      "type": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "status": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "start": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "end": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "log": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "EVENT": {
+    "fields": {
+      "type": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "source": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "ts": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "details": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  },
+  "CONFIG": {
+    "fields": {
+      "key": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "value": {
+        "type": "string",
+        "importance": 0.5
+      },
+      "updated": {
+        "type": "string",
+        "importance": 0.5
+      }
+    },
+    "next_id": 1,
+    "usage": 0,
+    "importance": 0.5
+  }
+}

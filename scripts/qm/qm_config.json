@@ -1,0 +1,8 @@
+{
+  "host": "10.1.34.103",
+  "port": 4243,
+  "account": "datastore",
+  "username": "qmuser",
+  "password": "REPLACE_ME",
+  "connect_timeout": 10
+}

@@ -52,6 +52,14 @@ This document serves as a central registry for all automation tools, scripts, an
 
 ## Database Interaction (OpenQM)
 
+| Tool/Script | Language/Type | Purpose |
+|-------------|--------------|---------|
+| `qm_connection.py` | Python | Context-manager wrapper around the QM TCP client protocol. |
+| `qm_tools.py` | Python | High-level CRUD/search helpers that store JSON in QM files. |
+| `qm_cli.py` | Python CLI | Command-line utility to add/get/update/delete/search records. |
+| `JPARSE` | OpenQM Basic | A subroutine for parsing and handling JSON data within OpenQM. |
+| `!CALLHTTP` | OpenQM Basic | A subroutine for making HTTP requests from within the OpenQM database. |
+
 | Tool/Script                   | Language/Type | Purpose                                                                 |
 | ----------------------------- | ------------- | ----------------------------------------------------------------------- |
 | `JPARSE`                      | OpenQM Basic  | A subroutine for parsing and handling JSON data within OpenQM.          |

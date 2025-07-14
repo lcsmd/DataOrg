@@ -1,0 +1,38 @@
+{
+    "sources": {
+        "local": [
+            {"path": "~/Documents", "category": "personal"},
+            {"path": "~/Downloads", "category": "personal"}
+        ],
+        "email": [],
+        "cloud": [],
+        "nas": [],
+        "vm": []
+    },
+    "file_types": {
+        "documents": [".pdf", ".doc", ".docx", ".txt", ".rtf", ".odt", ".md", ".tex", ".csv", ".xlsx", ".xls", ".ppt", ".pptx"],
+        "images": [".jpg", ".jpeg", ".png", ".gif", ".tiff", ".bmp", ".svg", ".raw", ".heic"],
+        "audio": [".mp3", ".wav", ".aac", ".flac", ".ogg", ".m4a", ".opus"],
+        "video": [".mp4", ".mov", ".avi", ".mkv", ".wmv", ".flv", ".webm", ".m4v"],
+        "code": [".py", ".js", ".java", ".c", ".cpp", ".h", ".html", ".css", ".php", ".rb", ".go", ".rs", ".ts", ".sh", ".bash", ".sql"],
+        "archives": [".zip", ".tar", ".gz", ".7z", ".rar"],
+        "data": [".json", ".xml", ".yaml", ".yml", ".sqlite", ".db"]
+    },
+    "excluded_dirs": [
+        "node_modules",
+        "__pycache__",
+        ".git",
+        "venv",
+        ".venv",
+        ".Trash",
+        "Library"
+    ],
+    "excluded_files": [
+        ".DS_Store",
+        "Thumbs.db",
+        ".gitignore",
+        ".gitattributes",
+        "desktop.ini"
+    ],
+    "max_file_size_mb": 500
+}

@@ -1,0 +1,25 @@
+{
+    "watch_directories": [
+        {"path": "~/Documents", "category": "personal", "recursive": true},
+        {"path": "~/Downloads", "category": "personal", "recursive": true},
+        {"path": "~/Desktop", "category": "personal", "recursive": true}
+    ],
+    "polling_interval_seconds": 300,
+    "excluded_dirs": [
+        "node_modules",
+        "__pycache__",
+        ".git",
+        "venv",
+        ".venv",
+        ".Trash",
+        "Library"
+    ],
+    "excluded_files": [
+        ".DS_Store",
+        "Thumbs.db",
+        ".gitignore",
+        ".gitattributes",
+        "desktop.ini"
+    ],
+    "max_file_size_mb": 500
+}

@@ -1,3 +1,15 @@
+"""
+This document outlines the phased, tiered development approach for the Unified Data Organization and Automation Framework. Each tier builds upon the last, with specific completion criteria (gates) that must be met before proceeding to the next phase.
+
+The four phases are:
+
+1. **Foundations**: Establish the core infrastructure for data storage, automation, and monitoring.
+2. **Indexing + Conversion**: Make data intelligent and accessible through indexing, transcription, and search.
+3. **Autonomous Agents**: Enable the AI agent to perform complex, autonomous tasks.
+4. **Long-Term Infrastructure**: Ensure the long-term resilience, integrity, and accessibility of the data archive.
+
+"""
+
 # 🗺️ Tier Roadmap and Gates
 
 This document outlines the phased, tiered development approach for the Unified Data Organization and Automation Framework. Each tier builds upon the last, with specific completion criteria (gates) that must be met before proceeding to the next phase.

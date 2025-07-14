@@ -1,0 +1,19 @@
+# Ignore macOS files
+.DS_Store
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# IDE/editor workspace files
+*.code-workspace
+
+# Environment files
+.env
+env.txt
+
+# Large binaries not meant for repo
+*.pdf

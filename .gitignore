@@ -17,3 +17,8 @@ env.txt
 
 # Large binaries not meant for repo
 *.pdf
+
+# Generated data maps and scan outputs
+state/*.jsonl
+state/data_map/*.csv
+state/data_map/*.md

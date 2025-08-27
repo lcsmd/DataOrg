@@ -1,0 +1,20 @@
+{
+  "legal": ["power of attorney", "notarized", "affidavit", "lien", "quitclaim", "title", "lawsuits"],
+  "medical_records": ["ehr", "ehi", "visit summary", "labcorp", "quest", "diagnosis", "procedure"],
+  "finance": ["amortization", "escrow", "loan", "invoice", "billing", "payout", "dividend", "discover card", "discoverlies"],
+  "insurance": ["deductible", "copay", "claim number", "member id", "explanation of benefits", "eob"],
+  "identity": ["birth certificate", "ssn", "social security", "passport", "visa"],
+  "photos": ["lightroom", "raw", "dng"],
+  "books_articles": ["preprint", "manuscript", "supplement", "appendix"],
+  "applications": ["installer", "dmg", "pkg"],
+  "office_docs": ["minutes", "agenda", "proposal", "sow", "invoice", "estimate"],
+  "conserve": ["conservation", "wildlife", "habitat", "environment", "ecosystem", "biodiversity"],
+  "psychiatry": ["psychiatry", "psych", "therapy", "therapist", "medication", "diagnosis", "mood", "depression", "anxiety"],
+  "ai": ["artificial intelligence", "ai", "ml", "machine learning", "deep learning", "neural", "llm", "transformer"],
+  "computer_science": ["algorithm", "data structure", "operating systems", "distributed", "compiler", "database", "cs"],
+  "medicine": ["medicine", "clinical", "patient", "treatment", "diagnosis", "guideline", "protocol", "trial"],
+  "estate": ["estate", "will", "trust", "executor", "probate", "inheritance", "condo", "chelsea", "brownstone", "cb"],
+  "correspondence": ["letter", "correspondence", "email", "mail", "post", "postcard", "envelope"],
+  "memorabilia": ["memorabilia", "souvenir", "keepsake", "memento", "collectible", "ticket stub"],
+  "writing": ["writing", "draft", "manuscript", "essay", "article", "notes", "outline"]
+}
